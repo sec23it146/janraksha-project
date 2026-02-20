@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 220 40% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 40% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 40% 13%;
+    --primary: 220 65% 18%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 30% 94%;
+    --secondary-foreground: 220 40% 13%;
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 28 90% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 20% 88%;
+    --input: 214 20% 88%;
+    --ring: 220 65% 18%;
+    --radius: 0.5rem;
+    --saffron: 28 90% 52%;
+    --saffron-foreground: 0 0% 100%;
+    --navy: 220 65% 18%;
+    --navy-light: 220 50% 30%;
+    --green-india: 140 60% 35%;
+    --green-india-foreground: 0 0% 100%;
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 210 80% 52%;
+    --info-foreground: 0 0% 100%;
+    --gradient-hero: linear-gradient(135deg, hsl(220 65% 18%), hsl(220 50% 28%), hsl(220 65% 18%));
+    --gradient-saffron: linear-gradient(135deg, hsl(28 90% 52%), hsl(35 95% 58%));
+    --gradient-tricolor: linear-gradient(180deg, hsl(28 90% 52%) 0%, hsl(0 0% 100%) 50%, hsl(140 60% 35%) 100%);
+    --shadow-card: 0 1px 3px 0 hsl(220 40% 13% / 0.06), 0 1px 2px -1px hsl(220 40% 13% / 0.06);
+    --shadow-elevated: 0 10px 30px -8px hsl(220 40% 13% / 0.12);
+    --shadow-saffron: 0 4px 20px -4px hsl(28 90% 52% / 0.35);
+    --sidebar-background: 220 65% 18%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 28 90% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 50% 24%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 50% 24%;
+    --sidebar-ring: 28 90% 52%;
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Source Sans 3', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+  input, textarea, select {
+    color: inherit;
+  }
+  input::placeholder, textarea::placeholder {
+    color: hsl(215 16% 47%);
+  }
+}
